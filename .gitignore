@@ -1,4 +1,5 @@
 # Python
+.venv/
 backend/.venv/
 __pycache__/
 *.pyc
@@ -10,10 +11,18 @@ frontend/dist/
 # Env
 .env
 *.env
+!.env.example
 
-# VS Code
+# Editors
 .vscode/
-.claude/
+
+# Claude Code: share rules/settings, keep personal and runtime files local
+.claude/*
+!.claude/settings.json
+!.claude/rules/
+!.claude/skills/
+.claude/settings.local.json
+.claude/skills/*/local-*
 
 # Temporary artifacts
 .tmp_dbx_nb/

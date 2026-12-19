@@ -1,0 +1,13 @@
+# Default owner for everything.
+*                                @LimbergVillcaCoraite
+
+# Agent rules and SDD artifacts are reviewed like code.
+/.claude/                        @LimbergVillcaCoraite
+/CLAUDE.md                       @LimbergVillcaCoraite
+/.specify/                       @LimbergVillcaCoraite
+
+# Production path.
+/.github/workflows/              @LimbergVillcaCoraite
+/scripts/                        @LimbergVillcaCoraite
+/docker-compose.yml              @LimbergVillcaCoraite
+/Caddyfile                       @LimbergVillcaCoraite
